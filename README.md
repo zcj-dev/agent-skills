@@ -15,6 +15,12 @@
 - Claude Code：`.claude/skills/<name>/SKILL.md`
 - 任何支持 Agent Skills 标准的工具：让 agent 读取该目录即可
 
+## 为什么值得用
+
+- **省时间**：每条 SOP 都是踩过坑的流程（429 重试边界、safe_path 坑、改完必须验）
+- **可预期**：固定的输出结构，agent 汇报有章法
+- **小而快**：每个 skill 只有 2–4 KB，不占 context
+
 ## 许可
 
 MIT
