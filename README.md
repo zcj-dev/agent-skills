@@ -1,5 +1,9 @@
 # agent-skills
 
+[![CI](https://github.com/zcj-dev/agent-skills/actions/workflows/ci.yml/badge.svg)](https://github.com/zcj-dev/agent-skills/actions/workflows/ci.yml)
+![license](https://img.shields.io/badge/license-MIT-green)
+![deps](https://img.shields.io/badge/deps-zero-lightgrey)
+
 三份给 AI coding agent 用的通用工程 SOP（SKILL.md）：
 
 | skill | 解决什么 |
@@ -20,6 +24,17 @@
 - **省时间**：每条 SOP 都是踩过坑的流程（429 重试边界、safe_path 坑、改完必须验）
 - **可预期**：固定的输出结构，agent 汇报有章法
 - **小而快**：每个 skill 只有 2–4 KB，不占 context
+
+## 校验
+
+每个 skill 的 frontmatter 都会被 CI 校验（目录名 = `name`、`description` 单行非空、body 非空且 < 8 KB）：
+
+```bash
+python scripts/validate_skills.py        # 逐个校验 skills/
+python -m unittest discover -s tests -p "test_*.py" -v
+```
+
+本地新增一个 skill 后先跑一遍，再提 PR —— 校验脚本本身就是这个仓库的验收标准。
 
 ## 许可
 
