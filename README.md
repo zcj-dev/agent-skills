@@ -1,10 +1,16 @@
+<div align="center">
+
 # agent-skills
 
 [![GitHub release](https://img.shields.io/github/v/release/zcj-dev/agent-skills)](https://github.com/zcj-dev/agent-skills/releases)
-[![CI](https://github.com/zcj-dev/agent-skills/actions/workflows/ci.yml/badge.svg)](https://github.com/zcj-dev/agent-skills/actions/workflows/ci.yml)
-[![Secret Scan](https://github.com/zcj-dev/agent-skills/actions/workflows/secret-scan.yml/badge.svg)](https://github.com/zcj-dev/agent-skills/actions/workflows/secret-scan.yml)
-![license](https://img.shields.io/badge/license-MIT-green)
-![deps](https://img.shields.io/badge/deps-zero-lightgrey)
+[![CI](https://img.shields.io/github/actions/workflow/status/zcj-dev/agent-skills/ci.yml)](https://github.com/zcj-dev/agent-skills/actions/workflows/ci.yml)
+[![Secret Scan](https://img.shields.io/github/actions/workflow/status/zcj-dev/agent-skills/secret-scan.yml)](https://github.com/zcj-dev/agent-skills/actions/workflows/secret-scan.yml)
+![License](https://img.shields.io/badge/license-MIT-green)
+![Deps](https://img.shields.io/badge/deps-zero-lightgrey)
+
+</div>
+
+---
 
 三份给 AI coding agent 用的通用工程 SOP（SKILL.md）：
 
@@ -38,6 +44,23 @@ python -m unittest discover -s tests -p "test_*.py" -v
 
 本地新增一个 skill 后先跑一遍，再提 PR —— 校验脚本本身就是这个仓库的验收标准。
 
-## 许可
+---
 
-MIT
+## 🤝 贡献
+
+欢迎提交 Issue 和 Pull Request。请先阅读 [**CONTRIBUTING.md**](./CONTRIBUTING.md) 了解贡献流程、提交规范与许可证说明。
+
+本项目遵循 [**Contributor Covenant 行为准则**](./CODE_OF_CONDUCT.md)，参与即表示同意遵守。
+
+---
+
+## 📬 联系
+
+- Mail: `jzc181068@gmail.com`
+- Issue 和 PR: [github.com/zcj-dev/agent-skills](https://github.com/zcj-dev/agent-skills)
+
+---
+
+## 📄 许可证
+
+本项目基于 [MIT 许可证](./LICENSE) 开源。
